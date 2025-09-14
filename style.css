@@ -1,0 +1,54 @@
+body {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Floating Hearts */
+.heart, .sticker, .glow {
+  position: absolute;
+  font-size: 20px;
+  animation: float 6s infinite ease-in;
+}
+.sticker { font-size: 24px; }
+.glow {
+  color: rgba(255,255,255,0.6);
+  text-shadow: 0 0 10px #fff, 0 0 20px pink, 0 0 40px #ff4d6d;
+  font-size: 26px;
+}
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-600px) scale(1.5); opacity: 0; }
+}
+
+/* Love Letter Card */
+.card-container {
+  perspective: 1000px;
+  width: 280px;
+  height: 180px;
+  cursor: pointer;
+}
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 1s;
+}
+.card-container.open .card {
+  transform: rotateY(180deg);
+}
+.card .front, .card .back {
+  position: absolute;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.card .front {
+  background: #fff;
+  display: flex;
+}
+.card .back {
+  background: #ff4d6d;
+  transform: rotateY(180deg);
+}

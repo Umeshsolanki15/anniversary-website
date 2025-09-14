@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy 35th Month Anniversary ❤️</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Romantic Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: 'Quicksand', sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    h1, h2 {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    h1 {
+      background: linear-gradient(90deg, #fff, #ffe4ec, #ffd6eb);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 2px 10px rgba(255, 255, 255, 0.6);
+    }
+
+    /* Stronger darker gradient for section heading */
+    section h2 {
+      background: linear-gradient(90deg, #ff0057, #d4006a, #8e0e7f);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 3px 12px rgba(255, 0, 100, 0.25);
+      font-size: 2.5rem;
+    }
+
+    /* Card titles gradient */
+    .card h3 {
+      background: linear-gradient(90deg, #ff4d6d, #d4006a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: bold;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff4d6d;
+      font-size: 20px;
+      animation: float 6s infinite ease-in;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-600px) scale(1.5); opacity: 0; }
+    }
+
+    /* Love letter modal */
+    .letter {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+      z-index: 50;
+    }
+
+    .letter.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .letter-card {
+      background: #fffdf8;
+      padding: 2rem;
+      border-radius: 1.5rem;
+      max-width: 90%;
+      transform: scale(0.7);
+      transition: transform 0.5s ease;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+      text-align: center;
+      position: relative;
+      border: 3px dashed #ff9eb5;
+    }
+
+    .letter.active .letter-card {
+      transform: scale(1);
+    }
+
+    .letter-card h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      color: #ff4d6d;
+      margin-bottom: 1rem;
+    }
+
+    .letter-card p {
+      font-size: 1.2rem;
+      font-style: italic;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Cards Section */
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 2px solid transparent;
+      background-clip: padding-box;
+      position: relative;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      border-radius: 1.5rem;
+      background: linear-gradient(135deg, #ff7eb3, #ffb6d9);
+      z-index: -1;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(255,0,100,0.2);
+    }
+
+    /* Sticker animations */
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    .animate-bounce-slow { animation: bounce-slow 3s infinite; }
+
+    @keyframes spin-slow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .animate-spin-slow { animation: spin-slow 12s linear infinite; }
+
+    @keyframes float-slow {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float { animation: float-slow 6s ease-in-out infinite; }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen text-center relative overflow-x-hidden">
+  
+  <!-- Floating Stickers -->
+  <div class="pointer-events-none fixed inset-0 z-10">
+    <img src="stickers/heart.png" class="w-12 md:w-16 absolute top-6 left-6 animate-bounce-slow opacity-80" />
+    <img src="stickers/rose.png" class="w-14 md:w-20 absolute top-10 right-10 animate-float opacity-90" />
+    <img src="stickers/star.png" class="w-10 md:w-14 absolute bottom-10 left-10 animate-spin-slow opacity-70" />
+    <img src="stickers/teddy.png" class="w-16 md:w-20 absolute bottom-6 right-6 animate-bounce opacity-85" />
+  </div>
+
+  <!-- Title -->
+  <h1 class="text-5xl md:text-7xl font-extrabold mb-6 animate-bounce relative z-20">
+    ❤️ Happy 35th Month Anniversary ❤️
+  </h1>
+
+  <!-- Message -->
+  <p class="text-lg md:text-2xl text-white max-w-2xl mb-10 italic px-4 relative z-20">
+    Every moment with you is a beautiful memory.  
+    Thank you for filling my heart with love for the past 35 months 💕  
+    Here’s to forever with you, my love. 🌹
+  </p>
+
+  <!-- Gallery -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 w-11/12 md:w-4/5 mb-16 relative z-20">
+    <img src="images/image1.jpg" class="rounded-2xl shadow-lg transform hover:scale-105 transition cursor-pointer" onclick="openLetter(1)" />
+    <img src="images/image2.jpg" class="rounded-2xl shadow-lg transform hover:scale-105 transition cursor-pointer" onclick="openLetter(2)" />
+    <img src="images/image3.jpg" class="rounded-2xl shadow-lg transform hover:scale-105 transition cursor-pointer" onclick="openLetter(3)" />
+  </div>
+
+  <!-- Love Letters -->
+  <div id="letter1" class="letter">
+    <div class="letter-card">
+      <h2>💌 My Love</h2>
+      <p>You are my favorite place to go when my mind searches for peace. 🌸</p>
+    </div>
+  </div>
+
+  <div id="letter2" class="letter">
+    <div class="letter-card">
+      <h2>🌹 Darling</h2>
+      <p>With you, every day feels like a fairytale. You are my dream come true. ✨</p>
+    </div>
+  </div>
+
+  <div id="letter3" class="letter">
+    <div class="letter-card">
+      <h2>❤️ My Forever</h2>
+      <p>No distance, no time, no circumstance can lessen my love for you. 💕</p>
+    </div>
+  </div>
+
+  <!-- Section with scroll cards -->
+  <section class="w-full bg-white py-16 mt-10 rounded-t-3xl shadow-inner relative z-20">
+    <h2 class="mb-8">Memories with You 💖</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 px-6">
+      <div class="card">
+        <h3 class="text-xl mb-3">First Date</h3>
+        <p>That day is still etched in my heart. The way you smiled melted me instantly. 🌸</p>
+      </div>
+      <div class="card">
+        <h3 class="text-xl mb-3">Adventures</h3>
+        <p>Every journey with you is unforgettable — full of love and laughter. ✈️</p>
+      </div>
+      <div class="card">
+        <h3 class="text-xl mb-3">Forever</h3>
+        <p>Through ups and downs, I’ll always choose you, again and again. ❤️</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Music -->
+  <button id="playMusic" class="fixed bottom-6 right-6 bg-white text-pink-600 px-4 py-2 rounded-full shadow-md hover:bg-pink-200 transition z-50">
+    🎶 Play Our Song
+  </button>
+  <audio id="bgMusic" loop>
+    <source src="music/yoursong.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Scripts -->
+  <script>
+    // Floating hearts
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      heart.style.top = window.innerHeight + "px";
+      heart.innerHTML = "❤";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 600);
+
+    // Music button
+    const playBtn = document.getElementById("playMusic");
+    const music = document.getElementById("bgMusic");
+
+    playBtn.addEventListener("click", async () => {
+      if (music.paused) {
+        await music.play();
+        playBtn.innerText = "⏸ Pause Music";
+      } else {
+        music.pause();
+        playBtn.innerText = "🎶 Play Our Song";
+      }
+    });
+
+    // Love letter open/close
+    function openLetter(id) {
+      document.getElementById("letter" + id).classList.add("active");
+    }
+    document.querySelectorAll(".letter").forEach(letter => {
+      letter.addEventListener("click", () => {
+        letter.classList.remove("active");
+      });
+    });
+  </script>
+</body>
+</html>
